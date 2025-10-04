@@ -1,0 +1,3 @@
+﻿  MargeSort.cpp
+C:\Users\Кирилл\source\repos\MargeSort\MargeSort.cpp(39,10): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+  MargeSort.vcxproj -> C:\Users\Кирилл\source\repos\MargeSort\x64\Debug\MargeSort.exe
